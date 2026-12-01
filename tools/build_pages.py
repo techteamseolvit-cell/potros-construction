@@ -143,7 +143,11 @@ def about():
 <section class="pg-team" aria-label="Meet the Potros team">
   <div class="wrap">
     <ul class="pg-team__list">{team_cards}</ul>
-    <figure class="pg-group rv"><img src="../assets/team/team-group.webp" alt="The Potros Construction team together at the office in Winchester, Virginia" loading="lazy" decoding="async" width="910" height="604"><figcaption>The Potros team at our office in Winchester.</figcaption></figure>
+    <div class="pg-pair rv">
+      <figure><img src="../assets/team/team-family-1.webp" alt="Four members of the Potros Construction team smiling together in front of the red wall at the office" loading="lazy" decoding="async" width="1672" height="941"></figure>
+      <figure><img src="../assets/team/team-family-2.webp" alt="Potros Construction team members in their branded jackets at the office in Winchester" loading="lazy" decoding="async" width="1672" height="941"></figure>
+    </div>
+    <p class="pg-pair__q rv">More than a crew, <em>we are a family</em> building for yours.</p>
   </div>
 </section>
 
