@@ -567,7 +567,6 @@ body:has(.potros-page){background:#0a0a0a!important}
 
 /* credit in the footer bar */
 .footer__bar{flex-wrap:wrap;gap:8px 18px}
-.footer__credit b{color:var(--red-hot);font-weight:400;padding:0 2px}
 .footer__credit a{display:inline;color:#fff;border-bottom:1px solid rgba(255,255,255,.35)}
 .footer__credit a:hover{color:var(--red-hot);border-color:var(--red-hot)}
 @media (max-width:640px){.footer__bar{flex-direction:column;align-items:flex-start}}

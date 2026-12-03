@@ -591,7 +591,6 @@ body:has(.potros-page){background:#0a0a0a!important}
 
 /* credit in the footer bar */
 .footer__bar{flex-wrap:wrap;gap:8px 18px}
-.footer__credit b{color:var(--red-hot);font-weight:400;padding:0 2px}
 .footer__credit a{display:inline;color:#fff;border-bottom:1px solid rgba(255,255,255,.35)}
 .footer__credit a:hover{color:var(--red-hot);border-color:var(--red-hot)}
 @media (max-width:640px){.footer__bar{flex-direction:column;align-items:flex-start}}
@@ -977,7 +976,7 @@ body:has(.potros-page){background:#0a0a0a!important}
       <p>Mon–Sat · 8:00 AM – 6:00 PM<br>Sunday closed</p>
     </div>
   </div>
-  <div class="wrap footer__bar"><span>© 2026 Potros Construction LLC</span><span class="footer__credit">Made with <b aria-label="love">♥</b> by <a href="https://seolvit.com" target="_blank" rel="noopener">Seolvit</a></span><span><a href="https://potrosconstruction.com/privacy-policy/">Privacy</a> · <a href="https://potrosconstruction.com/terms-and-conditions/">Terms</a></span></div>
+  <div class="wrap footer__bar"><span>© 2026 Potros Construction LLC</span><span class="footer__credit">Made with love by <a href="https://seolvit.com" target="_blank" rel="noopener">Seolvit</a></span><span><a href="https://potrosconstruction.com/privacy-policy/">Privacy</a> · <a href="https://potrosconstruction.com/terms-and-conditions/">Terms</a></span></div>
 </footer>
 
 <div class="lb" id="lb" hidden><button class="lb__x" id="lbX" aria-label="Close">×</button><button class="lb__n lb__n--p" id="lbP" aria-label="Previous">←</button><img id="lbImg" alt=""><button class="lb__n" id="lbN" aria-label="Next">→</button></div>
