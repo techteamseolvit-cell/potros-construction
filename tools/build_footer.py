@@ -24,6 +24,8 @@ CSS = '''
 #potros-footer .pf-bar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:50px;padding-top:22px;border-top:1px solid rgba(255,255,255,.13);font-size:13px;color:#a0a0a0}
 #potros-footer .pf-bar a{display:inline;font-size:13px;color:#a0a0a0;margin:0}
 #potros-footer .pf-bar a:hover{color:#e0100f}
+#potros-footer .pf-credit b{color:#e0100f;font-weight:400;padding:0 2px}
+#potros-footer .pf-credit a{color:#f5f5f5;border-bottom:1px solid rgba(255,255,255,.35)}
 @media (max-width:860px){
   #potros-footer{padding:54px 0 24px}
   #potros-footer .pf-grid{grid-template-columns:1fr 1fr;gap:34px 28px}
@@ -47,10 +49,11 @@ def build():
       <div><h3>Company</h3>{com}</div>
       <div><h3>Visit</h3><address>704 Baker Ln, Suite 5<br>Winchester, VA 22603</address><a href="tel:+15405148725">(540) 514-8725</a><p class="pf-hours">Mon–Sat · 8:00 AM – 6:00 PM<br>Sunday closed</p></div>
     </div>
-    <div class="pf-bar"><span>© 2026 Potros Construction LLC</span><span><a href="{SITE}/privacy-policy/">Privacy</a> · <a href="{SITE}/terms-and-conditions/">Terms</a></span></div>
+    <div class="pf-bar"><span>© 2026 Potros Construction LLC</span><span class="pf-credit">Made with <b aria-label="love">♥</b> by <a href="https://seolvit.com" target="_blank" rel="noopener">Seolvit</a></span><span><a href="{SITE}/privacy-policy/">Privacy</a> · <a href="{SITE}/terms-and-conditions/">Terms</a></span></div>
   </div>
 </footer>
 '''
+    html = html.encode('ascii', 'xmlcharrefreplace').decode('ascii')   # entities: safe with or without a charset declaration
     open(os.path.join(OUT, 'footer.html'), 'w', encoding='utf-8').write(html)
     open(os.path.join(OUT, 'footer.txt'), 'w', encoding='utf-8').write(html)
     print(len(html), 'bytes')

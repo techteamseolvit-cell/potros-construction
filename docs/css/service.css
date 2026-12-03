@@ -428,3 +428,10 @@ p,li,figcaption{text-wrap:pretty}
 .pg-pair__q{text-align:center;font-family:var(--serif);font-weight:400;font-size:clamp(24px,2.8vw,40px);line-height:1.15;margin:clamp(22px,3vw,40px) auto 0;max-width:24ch;text-wrap:balance}
 .pg-pair__q em{color:var(--red-hot)}
 @media (max-width:700px){.pg-pair{grid-template-columns:1fr}}
+
+/* credit in the footer bar */
+.footer__bar{flex-wrap:wrap;gap:8px 18px}
+.footer__credit b{color:var(--red-hot);font-weight:400;padding:0 2px}
+.footer__credit a{display:inline;color:#fff;border-bottom:1px solid rgba(255,255,255,.35)}
+.footer__credit a:hover{color:var(--red-hot);border-color:var(--red-hot)}
+@media (max-width:640px){.footer__bar{flex-direction:column;align-items:flex-start}}
