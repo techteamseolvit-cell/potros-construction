@@ -25,6 +25,7 @@ Reglas: no cambies el slug; un solo H1 por página; title ≤ 60 caracteres y me
 {
   "@context": "https://schema.org",
   "@type": "GeneralContractor",
+  "award": "BusinessRate Best of 2026 - Deck Builder, Winchester, VA",
   "@id": "https://potrosconstruction.com/#business",
   "name": "Potros Construction LLC",
   "url": "https://potrosconstruction.com/",
@@ -1090,8 +1091,17 @@ Reglas: no cambies el slug; un solo H1 por página; title ≤ 60 caracteres y me
   {
    "@type": "Person",
    "name": "Hugo Perez",
-   "jobTitle": "Founder",
+   "jobTitle": "Founder & Owner",
    "image": "https://techteamseolvit-cell.github.io/potros-construction/docs/assets/team/hugo-perez.webp",
+   "worksFor": {
+    "@id": "https://potrosconstruction.com/#business"
+   }
+  },
+  {
+   "@type": "Person",
+   "name": "Priscilla Pérez",
+   "jobTitle": "Owner",
+   "image": "https://techteamseolvit-cell.github.io/potros-construction/docs/assets/team/priscilla-perez.webp",
    "worksFor": {
     "@id": "https://potrosconstruction.com/#business"
    }
@@ -1125,9 +1135,9 @@ Reglas: no cambies el slug; un solo H1 por página; title ≤ 60 caracteres y me
   },
   {
    "@type": "Person",
-   "name": "Cris Reséndiz",
-   "jobTitle": "Sales Representative",
-   "image": "https://techteamseolvit-cell.github.io/potros-construction/docs/assets/team/cris-resendiz.webp",
+   "name": "Alex Estrada",
+   "jobTitle": "Phone Receptionist",
+   "image": "https://techteamseolvit-cell.github.io/potros-construction/docs/assets/team/alex-estrada.webp",
    "worksFor": {
     "@id": "https://potrosconstruction.com/#business"
    }
@@ -1197,7 +1207,7 @@ Reglas: no cambies el slug; un solo H1 por página; title ≤ 60 caracteres y me
     "@id": "https://potrosconstruction.com/#business",
     "name": "Potros Construction LLC",
     "telephone": "+1-540-514-8725",
-    "email": "potrosconstruction@gmail.com",
+    "email": "info@potrosconstruction.com",
     "address": {
      "@type": "PostalAddress",
      "streetAddress": "704 Baker Ln, Suite 5",
