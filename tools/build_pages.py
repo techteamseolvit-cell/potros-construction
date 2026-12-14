@@ -80,12 +80,13 @@ def crumbs_schema(name, url):
 
 
 # ───────────────────────── ABOUT ─────────────────────────
+HIDE_CARD = {'cris-resendiz'}   # not shown as an individual card (still in TEAM for the structured data)
 TEAM = [('Hugo Perez', 'Founder & Owner', 'hugo-perez'), ('Priscilla Pérez', 'Owner', 'priscilla-perez'), ('Jesús Trejo', 'CEO', 'jesus-trejo'), ('Eduardo Peguero', 'Project Manager', 'eduardo-peguero'), ('Leydy Arteaga', 'Office Manager', 'leydy-arteaga'), ('Cris Reséndiz', 'Sales Representative', 'cris-resendiz'), ('Alex Estrada', 'Phone Receptionist', 'alex-estrada')]   # add (name, role, photo slug) here
 
 
 def about():
     url = SITE + '/about-us/'
-    team_cards = ''.join(f'<li class="pg-member rv"><figure><img src="../assets/team/{sl}.webp" alt="{e(n)}{(", " + e(r)) if r else ""} at Potros Construction" loading="lazy" decoding="async" width="1086" height="1388"></figure><b>{e(n)}</b>{("<span>" + e(r) + "</span>") if r else ""}</li>' for n, r, sl in TEAM)
+    team_cards = ''.join(f'<li class="pg-member rv"><figure><img src="../assets/team/{sl}.webp" alt="{e(n)}{(", " + e(r)) if r else ""} at Potros Construction" loading="lazy" decoding="async" width="1086" height="1388"></figure><b>{e(n)}</b>{("<span>" + e(r) + "</span>") if r else ""}</li>' for n, r, sl in TEAM if sl not in HIDE_CARD)
     values = [('Work honestly', 'Clear scopes, straight answers and a written schedule before work begins. No surprises on the site or on the invoice.'),
               ('Treat others with respect', 'Your home, your time and your budget come first. Our crew leaves every property as clean as it was found.'),
               ('Take pride in everything we do', 'From the base under a paver to the last cap on a wall, the details nobody sees are the ones we care about most.')]
